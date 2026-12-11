@@ -1,0 +1,12 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!890905787 &1
+VersionControlSettings:
+  m_ObjectHideFlags: 0
+  m_Mode: Visible Meta Files
+<<<<<<< HEAD
+  m_TrackPackagesOutsideProject: 0
+=======
+  m_CollabEditorSettings:
+    inProgressEnabled: 1
+>>>>>>> 185f1abb4e189049d7a96c6b8dbc660ed1ab7a62
